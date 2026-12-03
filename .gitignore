@@ -1,0 +1,20 @@
+/target
+
+.env
+
+# Local config
+config.local.toml
+
+# IDE Settings
+.idea/
+.vscode/
+
+
+# OS-generated files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
